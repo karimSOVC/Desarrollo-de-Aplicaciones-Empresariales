@@ -1,0 +1,37 @@
+.login-page {
+  display: grid;
+  place-items: start center;
+}
+
+.login-card {
+  display: flex;
+  width: min(420px, 100%);
+  flex-direction: column;
+  gap: 10px;
+  padding: 30px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+
+.login-card .page-subtitle {
+  margin-bottom: 10px;
+}
+
+.login-card .field-label {
+  margin-top: 6px;
+}
+
+.login-card .button {
+  margin-top: 12px;
+}
+
+.login-error {
+  margin: 6px 0 0;
+  padding: 10px 12px;
+  border-left: 3px solid #ff6b6b;
+  border-radius: 4px;
+  background: rgba(255, 107, 107, 0.12);
+  color: #fff;
+  font-size: 0.9rem;
+}

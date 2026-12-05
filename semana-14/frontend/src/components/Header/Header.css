@@ -1,0 +1,126 @@
+/* Transparent bar over the banner, darker at the top */
+.header {
+  position: fixed;
+  top: 0;
+  right: 0;
+  left: 0;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  gap: 34px;
+  height: var(--header-h);
+  padding: 0 var(--page-x);
+  background: linear-gradient(180deg, rgba(8, 8, 11, 0.95) 0%, rgba(8, 8, 11, 0.7) 55%, rgba(8, 8, 11, 0) 100%);
+}
+
+.header-logo {
+  color: var(--accent);
+  font-size: 1.7rem;
+  font-weight: 900;
+  letter-spacing: 1px;
+  text-decoration: none;
+  text-transform: uppercase;
+  text-shadow: 0 2px 14px rgba(31, 111, 255, 0.45);
+}
+
+.header-nav {
+  display: flex;
+  gap: 22px;
+  font-size: 0.92rem;
+}
+
+.header-nav a {
+  color: #d6d6dc;
+  font-weight: 500;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.header-nav a:hover {
+  color: #fff;
+}
+
+.header-favorites {
+  border: 1px solid rgba(31, 111, 255, 0.7);
+  background: rgba(31, 111, 255, 0.16);
+  color: var(--star);
+  text-decoration: none;
+}
+
+@media (max-width: 720px) {
+  .header-nav {
+    display: none;
+  }
+}
+
+/* NavLink marks the page that is open */
+.header-nav a.active {
+  color: #fff;
+  font-weight: 700;
+  box-shadow: 0 2px 0 var(--accent);
+}
+
+/* Week 14: cart counter and the logged-in user */
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-left: auto;
+}
+
+.header-cart {
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  background: rgba(255, 255, 255, 0.06);
+  color: #fff;
+  text-decoration: none;
+}
+
+.header-cart.active {
+  border-color: var(--accent);
+}
+
+.header-cart-count {
+  display: inline-grid;
+  min-width: 22px;
+  height: 22px;
+  padding: 0 6px;
+  place-items: center;
+  border-radius: 999px;
+  background: var(--accent);
+  color: #fff;
+  font-size: 0.78rem;
+}
+
+.header-user {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #d6d6dc;
+  font-size: 0.9rem;
+}
+
+.header-user-name strong {
+  color: #fff;
+}
+
+.header-logout,
+.header-login {
+  padding: 7px 14px;
+  border: 1px solid var(--accent);
+  border-radius: 999px;
+  background: transparent;
+  color: #fff;
+  font: inherit;
+  font-size: 0.86rem;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.header-login {
+  background: var(--accent);
+}
+
+.header-logout:hover {
+  background: var(--accent-soft);
+}

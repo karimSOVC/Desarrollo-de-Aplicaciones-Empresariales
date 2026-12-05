@@ -1,0 +1,20 @@
+/* Design tokens: dark streaming style (week 11) */
+:root {
+  --bg: #0f0f13;
+  --bg-deep: #08080b;
+  --surface: #1a1a20;
+  --surface-2: #26262e;
+  --text: #f3f3f5;
+  --muted: #a4a4b0;
+  --line: #2f2f38;
+  --accent: #1f6fff;
+  --accent-hover: #3b84ff;
+  --accent-soft: rgba(31, 111, 255, 0.16);
+  --star: #6fb1ff;
+  --radius: 8px;
+  --shadow-sm: 0 4px 14px rgba(0, 0, 0, 0.35);
+  --shadow-lg: 0 22px 50px rgba(0, 0, 0, 0.65);
+  --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --page-x: 4vw;
+  --header-h: 72px;
+}

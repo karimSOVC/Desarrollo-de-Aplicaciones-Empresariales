@@ -1,0 +1,84 @@
+.orders {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  margin-top: 26px;
+}
+
+.order {
+  padding: 20px 22px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+
+.order-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.order-title {
+  margin: 0 0 2px;
+  color: #fff;
+  font-size: 1.15rem;
+}
+
+.order-status {
+  padding: 5px 12px;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.order-status-pending {
+  border: 1px solid #f5c542;
+  color: #f5c542;
+}
+
+.order-status-paid {
+  border: 1px solid #4cd07d;
+  color: #4cd07d;
+}
+
+.order-status-cancelled {
+  border: 1px solid #ff6b6b;
+  color: #ff6b6b;
+}
+
+.order-lines {
+  width: 100%;
+  margin-top: 14px;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+.order-lines th,
+.order-lines td {
+  padding: 8px 6px;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+}
+
+.order-lines th {
+  color: var(--muted);
+  font-size: 0.76rem;
+  text-transform: uppercase;
+}
+
+.order-lines th:not(:first-child),
+.order-lines td:not(:first-child) {
+  text-align: right;
+}
+
+.order-total {
+  margin: 12px 0 0;
+  color: #d6d6dc;
+  text-align: right;
+}
+
+.order-total strong {
+  color: var(--star);
+  font-size: 1.2rem;
+}

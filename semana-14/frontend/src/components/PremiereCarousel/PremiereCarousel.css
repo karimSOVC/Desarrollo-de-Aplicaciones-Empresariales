@@ -1,0 +1,107 @@
+/* Row of premieres; the arrows sit over its sides */
+.carousel {
+  position: relative;
+}
+
+.carousel-track {
+  display: grid;
+  grid-auto-flow: column;
+  gap: 14px;
+  overflow-x: auto;
+  padding: 10px 0 14px;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+}
+
+.carousel-track::-webkit-scrollbar {
+  display: none;
+}
+
+.carousel-controls {
+  position: absolute;
+  inset: 0 calc(var(--page-x) * -1);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  pointer-events: none;
+}
+
+.carousel-controls .button {
+  width: 44px;
+  height: 120px;
+  padding: 0;
+  border-radius: 0 6px 6px 0;
+  background: rgba(8, 8, 11, 0.7);
+  font-size: 2.2rem;
+  line-height: 1;
+  opacity: 0.55;
+  pointer-events: auto;
+}
+
+.carousel-controls .button:last-child {
+  border-radius: 6px 0 0 6px;
+}
+
+.carousel:hover .carousel-controls .button {
+  opacity: 1;
+}
+
+.carousel-controls .button:hover {
+  background: rgba(8, 8, 11, 0.9);
+  transform: none;
+}
+
+.premiere-card {
+  overflow: hidden;
+  border-radius: var(--radius);
+  background: var(--surface);
+  scroll-snap-align: start;
+  transition: transform 0.3s var(--ease), box-shadow 0.3s;
+}
+
+.premiere-card:hover {
+  transform: scale(1.04);
+  box-shadow: var(--shadow-lg);
+}
+
+/* Without a poster: a gradient with the title takes its place */
+.premiere-card-art {
+  display: flex;
+  align-items: flex-end;
+  aspect-ratio: 2 / 3;
+  padding: 14px;
+  background: linear-gradient(135deg, hsl(var(--hue) 70% 45%), hsl(calc(var(--hue) + 50) 70% 28%));
+  color: #fff;
+  font-size: 1.15rem;
+  font-weight: 800;
+  line-height: 1.1;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.4);
+}
+
+.premiere-card-poster {
+  width: 100%;
+  aspect-ratio: 2 / 3;
+  object-fit: cover;
+}
+
+.premiere-card-body {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  padding: 12px 14px 14px;
+}
+
+.premiere-card-title {
+  margin: 0;
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 800;
+}
+
+.premiere-card-date {
+  margin: 0;
+  color: #6fb1ff;
+  font-size: 0.84rem;
+  font-weight: 700;
+}

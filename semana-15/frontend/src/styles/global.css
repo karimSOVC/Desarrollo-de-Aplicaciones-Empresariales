@@ -1,0 +1,193 @@
+/* Base styles shared by the whole page */
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: var(--accent);
+  color: #fff;
+}
+
+a {
+  color: inherit;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+/* Typography */
+h1,
+h2,
+h3 {
+  line-height: 1.15;
+  letter-spacing: -0.3px;
+}
+
+p {
+  margin: 0 0 12px;
+}
+
+/* Forms: labels and text inputs */
+.field-label {
+  display: block;
+  margin-bottom: 8px;
+  color: var(--muted);
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.4px;
+  text-transform: uppercase;
+}
+
+.field-input {
+  width: 100%;
+  min-width: 0;
+  padding: 12px 16px;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  border-radius: 6px;
+  background: rgba(15, 15, 19, 0.65);
+  color: var(--text);
+  font: inherit;
+  backdrop-filter: blur(6px);
+  transition: border-color 0.2s, box-shadow 0.2s, background 0.2s;
+}
+
+.field-input::placeholder {
+  color: #8b8b96;
+}
+
+.field-input:focus {
+  border-color: #fff;
+  background: rgba(15, 15, 19, 0.85);
+  box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.12);
+  outline: none;
+}
+
+/* Small labels: classification, genre, duration */
+.tag {
+  display: inline-block;
+  padding: 3px 9px;
+  border-radius: 4px;
+  background: rgba(255, 255, 255, 0.08);
+  color: #cfcfd6;
+  font-size: 0.76rem;
+  font-weight: 600;
+}
+
+.tag-accent {
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  background: transparent;
+  color: #fff;
+}
+
+/* Utilities */
+.text-muted {
+  color: var(--muted);
+}
+
+.text-center {
+  text-align: center;
+}
+
+/* Typography for sections (lab 11) */
+.eyebrow {
+  margin: 0 0 4px;
+  color: var(--accent);
+  font-size: 0.74rem;
+  font-weight: 800;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+.section-title {
+  margin: 0 0 16px;
+  color: #fff;
+  font-size: 1.5rem;
+  font-weight: 800;
+}
+
+/* Utility: small rounded counter or badge */
+.pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 13px;
+  border-radius: 999px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+/* Pages that use the API (store catalog and product form) */
+.page {
+  min-height: 70vh;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: calc(var(--header-h) + 40px) var(--page-x) 20px;
+}
+
+.page-wide {
+  max-width: 1280px;
+}
+
+.page-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 24px;
+}
+
+.page-title {
+  margin: 4px 0 4px;
+  color: #fff;
+  font-size: 2.4rem;
+  font-weight: 900;
+}
+
+.page-subtitle {
+  margin: 0;
+}
+
+.page-error {
+  padding: 26px;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  border-left: 4px solid var(--accent);
+  border-radius: var(--radius);
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.page-error-title {
+  margin: 0 0 6px;
+  color: #fff;
+  font-size: 1.15rem;
+}

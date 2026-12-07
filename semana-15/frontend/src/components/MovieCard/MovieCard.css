@@ -1,0 +1,131 @@
+.movie-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border-radius: var(--radius);
+  background: var(--surface);
+  transition: transform 0.3s var(--ease), box-shadow 0.3s;
+}
+
+/* Grows a little over the others, like a streaming catalog */
+.movie-card:hover {
+  z-index: 2;
+  transform: scale(1.04);
+  box-shadow: var(--shadow-lg);
+}
+
+.movie-card-selected {
+  box-shadow: 0 0 0 2px var(--accent);
+}
+
+/* The poster is a button: clicking it shows the movie in the banner */
+.movie-card-poster {
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 2 / 3;
+  overflow: hidden;
+  padding: 0;
+  border: 0;
+  background: var(--surface-2);
+  cursor: pointer;
+}
+
+.movie-card-poster img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s var(--ease), filter 0.3s;
+}
+
+.movie-card:hover .movie-card-poster img {
+  transform: scale(1.06);
+  filter: brightness(1.08);
+}
+
+/* Shade at the bottom of the poster so it joins the card */
+.movie-card-poster::after {
+  content: '';
+  position: absolute;
+  inset: auto 0 0;
+  height: 40%;
+  background: linear-gradient(0deg, var(--surface) 0%, rgba(26, 26, 32, 0) 100%);
+}
+
+.movie-card-rating {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  z-index: 1;
+  padding: 3px 9px;
+  border-radius: 4px;
+  background: rgba(0, 0, 0, 0.72);
+  color: var(--star);
+  font-size: 0.82rem;
+  font-weight: 800;
+  backdrop-filter: blur(4px);
+}
+
+.movie-card-favorite-badge {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  z-index: 1;
+  padding: 3px 9px;
+  border-radius: 4px;
+  background: var(--accent);
+  color: #fff;
+  font-size: 0.74rem;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.movie-card-body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: -18px;
+  padding: 0 14px 14px;
+  position: relative;
+}
+
+.movie-card-title {
+  margin: 0;
+  color: #fff;
+  font-size: 1.02rem;
+  font-weight: 800;
+  line-height: 1.25;
+}
+
+.movie-card-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.movie-card-synopsis {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.84rem;
+  line-height: 1.45;
+}
+
+.movie-card-showtimes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: auto 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.movie-card-showtimes li {
+  padding: 4px 9px;
+  border-radius: 4px;
+  background: rgba(255, 255, 255, 0.08);
+  color: #e9e9ee;
+  font-size: 0.82rem;
+  font-weight: 700;
+}

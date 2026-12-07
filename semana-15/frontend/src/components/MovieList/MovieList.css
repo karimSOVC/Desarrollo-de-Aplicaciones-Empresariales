@@ -1,0 +1,42 @@
+.movie-list {
+  padding: 30px var(--page-x) 10px;
+  scroll-margin-top: var(--header-h);
+}
+
+.movie-list-title {
+  margin: 0;
+  color: #fff;
+  font-size: 1.5rem;
+  font-weight: 800;
+}
+
+.movie-list-subtitle {
+  margin: 4px 0 20px;
+  color: var(--muted);
+}
+
+/* Empty state: no movie matches the search */
+.movie-list-empty {
+  padding: 56px 24px;
+  border: 1px dashed rgba(255, 255, 255, 0.2);
+  border-radius: var(--radius);
+  background: var(--surface);
+  text-align: center;
+}
+
+.movie-list-empty-icon {
+  margin: 0;
+  font-size: 2.6rem;
+}
+
+.movie-list-empty-title {
+  margin: 8px 0 6px;
+  color: #fff;
+  font-size: 1.25rem;
+}
+
+.movie-list-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 18px;
+}

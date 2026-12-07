@@ -1,0 +1,8 @@
+Django>=5.2,<7
+djangorestframework>=3.16
+djangorestframework-simplejwt>=5.5
+drf-spectacular>=0.28
+requests>=2.32
+django-cors-headers>=4.9
+Pillow>=11
+python-dotenv>=1.1
